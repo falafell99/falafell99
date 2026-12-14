@@ -6,7 +6,7 @@
 </picture>
 
 # Rafael Ibayev
-### Systems Engineer · AI Researcher · Builder
+### ML Engineer / Builder
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=7B68EE&center=true&vCenter=true&width=600&lines=Distributed+Systems+%7C+Multi-Agent+RL+%7C+AI+Architectures;Building+systems+that+think%2C+scale%2C+and+endure.;CS+Student+%40+ELTE+%C2%B7+Data+Engineer+%40+Bosch)](https://git.io/typing-svg)
 
