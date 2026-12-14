@@ -23,8 +23,8 @@
 ## `> whoami`
 
 ```
-CS student @ ELTE, Budapest — building distributed systems, MARL, and AI architectures.
-Currently: Data Engineer, Bosch (2026 – present) — building data pipelines and
+CS student @ ELTE, Budapest - building distributed systems, MARL, and AI architectures.
+Currently: Data Engineer, Bosch (2026 – present) - building data pipelines and
 infrastructure for ADAS.
 ```
 
