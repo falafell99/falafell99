@@ -361,7 +361,7 @@ Building data pipelines and infrastructure for ADAS (Advanced Driver-Assistance 
 ---
 
 [![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-ibayev-17889b334/)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-7B68EE?style=for-the-badge&logo=vercel&logoColor=white)](https://rafael-ibayev-portfolioo.vercel.app)
+[![Portfolio](https://rafael.best)
 
 <br/>
 
