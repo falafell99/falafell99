@@ -6,7 +6,7 @@
 ## Rafael Ibayev
 
 Working on ways for people to control machines with their body and mind.<br>
-Data Engineer at Bosch, CS at ELTE. Previously founded [replume.dev](https://replume.dev).
+Data Engineer @ Bosch, CS @ ELTE. Previously founded [replume.dev](https://replume.dev).
 
 <a href="https://rafael.best"><img src="assets/web.svg" width="20" alt="rafael.best"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/rafaelibayev"><img src="assets/x.svg" width="20" alt="X"></a>&nbsp;&nbsp;&nbsp;
