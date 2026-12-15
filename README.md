@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hand-dark.gif">
-  <img src="assets/hand-light.gif" alt="" width="260">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hands-dark.gif">
+  <img src="assets/hands-light.gif" alt="" width="100%">
 </picture>
 
 ## Rafael Ibayev
