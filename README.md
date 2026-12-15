@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-dark.gif">
-  <img src="assets/ascii-light.gif" alt="Rafael Ibayev, ASCII portrait" width="460">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hand-dark.gif">
+  <img src="assets/hand-light.gif" alt="" width="260">
 </picture>
 
 ## Rafael Ibayev
