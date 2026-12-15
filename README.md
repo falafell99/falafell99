@@ -1,6 +1,14 @@
-Rafael Ibayev
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="" width="100%">
+</picture>
+
+## Rafael Ibayev
 
 Working on ways for people to control machines with their body and mind.<br>
 Data at Bosch, CS at ELTE. Previously founded [replume.dev](https://replume.dev).
 
-[rafael.best](https://rafael.best) · [x](https://x.com/rafaelibayev) · [linkedin](https://www.linkedin.com/in/rafael-ibayev-17889b334/)
+<a href="https://rafael.best"><img src="assets/web.svg" width="20" alt="rafael.best"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/rafaelibayev"><img src="assets/x.svg" width="20" alt="X"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/rafael-ibayev-17889b334/"><img src="assets/linkedin.svg" width="20" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:rafael@replume.dev"><img src="assets/mail.svg" width="20" alt="Email"></a>
