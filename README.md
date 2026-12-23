@@ -8,7 +8,7 @@
 building <br>
 Data Engineer @ Bosch, CS @ ELTE. Previously founded [replume.dev](https://replume.dev).
 
-<a href="https://rafael.best"><img src="assets/web.svg" width="20" alt="rafael.best"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://rafael.rest"><img src="assets/web.svg" width="20" alt="rafael.rest"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/rafaelibayev"><img src="assets/x.svg" width="20" alt="X"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/rafael-ibayev-17889b334/"><img src="assets/linkedin.svg" width="20" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:rafael@replume.dev"><img src="assets/mail.svg" width="20" alt="Email"></a>
